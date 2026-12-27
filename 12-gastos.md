@@ -33,4 +33,4 @@ Análisis de **egresos reales** (movimientos), cruzado con **presupuestos** del 
 
 ---
 
-← [Proyecciones](10-proyecciones.md) · [Índice](README.md) · [FAQ](09-preguntas-frecuentes.md) →
+← [Proyecciones](10-proyecciones.md) · [Índice](README.md) · [Reportes](13-reportes.md) →

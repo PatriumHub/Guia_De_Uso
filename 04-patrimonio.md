@@ -26,9 +26,13 @@ Inmuebles u otros bienes raíces, con valuación y vínculo opcional a un pasivo
 
 Plata que te deben. Suman al activo si están marcados para patrimonio.
 
-- Listado general: ordená clicando las cabeceras (deudor, acreedor, pendiente, vence, estado).
+- Listado general: ordená clicando las cabeceras (mes, año, deudor, acreedor, pendiente, vence, estado).
+- Columnas **Mes** y **Año**: los del vencimiento (si el cobrable no tiene vencimiento, los de cuando lo cargaste). Arriba tenés los filtros **Mes**, **Año** y **Deudor**, que se combinan: noviembre de 2026, todos los noviembres, todo 2026, o solo lo de un deudor en cualquiera de esos períodos. En el listado general también ajustan los totales y los gráficos. **Limpiar** los saca a todos.
+- Los filtros quedan guardados en el link: si entrás a editar, cobrar o eliminar un cobrable, al guardar (o con **Volver**) volvés a la lista con los mismos filtros.
 - En persona/empresa → pestaña **Cobrables**: ves también la **fecha de vencimiento** y podés ordenar igual.
-- Si agregás o cobrás desde la ficha de una persona/empresa, al guardar volvés a esa ficha (no al listado general).
+- Cada fila tiene iconos para **editar** (lápiz), **cobrar** (tarjeta, si no está pago) y **eliminar** (tachito, pide confirmación). También podés borrarlo desde abajo del formulario de edición.
+- Si eliminás un cobrable que ya estaba pago, el cobro que se acreditó en la cuenta **queda** como movimiento; si también querés revertir el saldo, borrá ese movimiento en Movimientos.
+- Si agregás, editás, cobrás o eliminás desde la ficha de una persona/empresa, volvés a esa ficha (no al listado general).
 
 ## Pasivos
 

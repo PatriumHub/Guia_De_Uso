@@ -45,7 +45,13 @@ Se recalculan los saldos. Si era un pago de presupuesto, ese gasto vuelve a pend
 
 ## ¿Puedo ordenar tablas?
 
-Sí: clic en el título de la columna. Aplica en Presupuestos, Cuentas, Movimientos y **Cobrables** (listado general y pestaña en persona/empresa).
+Sí: clic en el título de la columna. Aplica en Presupuestos, Movimientos y **Cobrables** (listado general y pestaña en persona/empresa).
+
+## ¿Cómo edito o borro un cobrable?
+
+Con los iconos de la fila (lápiz para editar, tachito para eliminar), tanto en el listado general como en la pestaña **Cobrables** de cada persona o empresa. Si ya estaba cobrado, el ingreso que entró a la cuenta no se borra: eliminá ese movimiento si también querés revertirlo.
+
+**Cuentas** se ordena distinto: arrastrás cada cuenta desde el agarre y la agrupás bajo **categorías y subcategorías de color**. Ver [Cuentas y movimientos](03-cuentas-y-movimientos.md#categorías-y-orden).
 
 ## ¿Puedo compartir una cuenta entre dos personas?
 
